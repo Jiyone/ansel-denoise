@@ -1,0 +1,22 @@
+{
+ "bundle_sha256": "cf0c870c7a4aeaff3a5f046c5cfe294bb7e98e916cd8a240bf5b98bc5113e2c4",
+ "cameras": {
+  "Canon Canon EOS 100D": 16,
+  "Canon Canon EOS 5DS R": 16,
+  "Canon Canon EOS 600D": 176,
+  "Canon Canon EOS R5": 16,
+  "FUJIFILM X-T3": 32,
+  "NIKON CORPORATION NIKON D700": 7328,
+  "NIKON CORPORATION NIKON Z 6": 2448,
+  "SONY ILCE-6000": 16,
+  "SONY ILCE-7M4": 16
+ },
+ "created": "2026-07-19T15:43:33+00:00",
+ "format": 1,
+ "grant": "I own the rights to these photographs and I license the packed tiles under the Ansel Training Data License 1.1 (LICENSE-DATA.md): anyone may use them with the ansel-denoise training stack to audit, reproduce and benchmark the training, or to train their own denoising models \u2014 whose weights are theirs, commercial use included; feeding the tiles to any training stack able to learn anything else than denoising (style, generative AI) is explicitly forbidden.",
+ "handle": "your-github-name",
+ "license": "ATDL-1.1",
+ "n_shards": 629,
+ "n_tiles": 10064,
+ "url": "https://www.dropbox.com/scl/fi/kmkcch2jxd6thrwdz9uq0/ansel-denoise-contrib-jiyone-20260719.tar.gz?rlkey=agmov7tdz7n02honmjf3pbe06"
+}
